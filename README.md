@@ -32,11 +32,11 @@ The full list of files, sources and licenses is in **`references.txt`**, inside 
 
 Loferite does not collect any data. Everything you import stays on your device, is excluded from backups, and is never transmitted. The app includes no analytics, tracking or advertising.
 
-The full policy, including your rights under the GDPR, is on the [web page](https://synaptrek.github.io/loferite-app/#privacy) and in the app.
+The full policy, including your rights under the GDPR, is on the [web page](https://loferite.firnstem.dev/#privacy) and in the app.
 
 ## Support
 
-Found a problem, or have an idea? Write to **loferite [at] tuta [dot] io**, or use **Settings ▸ Support ▸ Send feedback** inside the app, which opens a pre-filled email in your Mail app that you review and send yourself.
+Found a problem, or have an idea? Write to **loferite [at] firnstem [dot] dev**, or use **Settings ▸ Support ▸ Send feedback** inside the app, which opens a pre-filled email in your Mail app that you review and send yourself.
 Please don't include personal, patient or research-subject information, or any images, in your message.
 
 ## License
